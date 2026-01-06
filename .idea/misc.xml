@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="uv (Studia-Technologie-Obiektowe-Projekt)" />
+  </component>
+  <component name="KubernetesApiProvider">{}</component>
+  <component name="MojoSettings">
+    <option name="profiles">
+      <map>
+        <entry key="default">
+          <value>
+            <MojoSettingsProfile />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="uv (Studia-Technologie-Obiektowe-Projekt)" project-jdk-type="Python SDK" />
+</project>
